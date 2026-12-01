@@ -1,0 +1,5 @@
+deep-translator>=1.11
+rich>=13.0
+# Opcionais: corrigem a exibição do persa em terminais sem suporte a RTL (/rtl)
+python-bidi>=0.4
+arabic-reshaper>=3.0
